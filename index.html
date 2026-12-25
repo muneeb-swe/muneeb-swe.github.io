@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EMR%3C/text%3E%3C/svg%3E" />
+<title>Muneeb Ur Rehman — Software Engineer &amp; Product Builder</title>
+<meta name="description" content="Portfolio of Muneeb Ur Rehman, BS Software Engineering student at the University of Haripur (CGPA 3.80). Builder of Noise Reducer AI — a live web product, self-hosted DeepFilterNet API and Google Play app — plus two live SEO websites and AttendX." />
+<meta name="author" content="Muneeb Ur Rehman" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Muneeb Ur Rehman — Software Engineer &amp; Product Builder" />
+<meta property="og:description" content="I build products people actually use: Noise Reducer AI on web and Google Play, two live SEO websites, and AttendX. Open to internships, junior roles and freelance work." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Muneeb Ur Rehman — Software Engineer &amp; Product Builder" />
+<meta name="twitter:description" content="Builder of Noise Reducer AI (web + Google Play), polytranslators.com and theelvishtranslator.com. BS Software Engineering, University of Haripur, CGPA 3.80." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muneeb Ur Rehman",
+  "email": "mailto:immuneebofficial@gmail.com",
+  "jobTitle": "Software Engineering Student & Product Builder",
+  "address": { "@type": "PostalAddress", "addressLocality": "Haripur", "addressCountry": "PK" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Haripur" },
+  "sameAs": [
+    "https://github.com/muneeb-swe",
+    "https://www.linkedin.com/in/muneeb-ur--rehman/"
+  ],
+  "knowsAbout": ["Python", "PHP", "Dart", "Flutter", "WordPress", "FastAPI", "Technical SEO", "Linux VPS", "REST APIs"],
+  "knowsLanguage": ["Urdu", "English"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#ffffff;
+    --ink:#0b1220;
+    --ink-2:#243044;
+    --muted:#5b6b82;
+    --faint:#8a97ab;
+    --line:#e6eaf1;
+    --line-2:#d7dee9;
+    --panel:#f7f9fc;
+    --accent:#4f46e5;
+    --accent-2:#0ea5a4;
+    --accent-soft:#eef0fe;
+    --dark:#0a0f1e;
+    --dark-2:#111a30;
+    --dark-line:#22304f;
+    --radius:18px;
+    --max:1180px;
+    --shadow:0 24px 60px -24px rgba(11,18,32,.22);
+    --shadow-sm:0 10px 30px -14px rgba(11,18,32,.18);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--accent);color:#fff}
+  h1,h2,h3{font-family:"Sora",system-ui,sans-serif;line-height:1.12;letter-spacing:-.02em;margin:0}
+  p{margin:0}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  :focus-visible{outline:3px solid rgba(79,70,229,.45);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:200;border-radius:0 0 12px 0;font-weight:700}
+  .skip:focus{left:0;color:#fff}
+
+  /* ---------- Nav ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;gap:28px;min-height:68px}
+  .brand{display:flex;align-items:center;gap:12px;color:var(--ink);font-family:"Sora",sans-serif;font-weight:700;font-size:17px;letter-spacing:-.01em;min-height:44px}
+  .brand:hover{text-decoration:none}
+  .brand .mark{
+    width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),#7c6cf0);color:#fff;font-size:15px;font-weight:800;
+    box-shadow:0 8px 18px -8px rgba(79,70,229,.7);
+  }
+  .brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.02em}
+  nav.links{display:flex;gap:4px;margin-left:auto}
+  nav.links a{color:var(--ink-2);font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+  nav.links a:hover{background:var(--panel);text-decoration:none;color:var(--ink)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:12px 22px;border-radius:12px;border:1px solid transparent;
+    font-family:"Manrope",sans-serif;font-weight:700;font-size:15.5px;cursor:pointer;
+    transition:transform .15s ease,box-shadow .15s ease,background .15s ease;text-decoration:none;
+  }
+  .btn:hover{text-decoration:none}
+  .btn:active{transform:translateY(1px) scale(.99)}
+  .btn-primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:#1a2742}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 14px 28px -14px rgba(79,70,229,.8)}
+  .btn-accent:hover{background:#4338ca}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line-2)}
+  .btn-ghost:hover{border-color:var(--ink);background:var(--panel)}
+  .nav-cta{min-height:44px;padding:10px 18px}
+  .menu-btn{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line-2);background:#fff;border-radius:12px;cursor:pointer;place-items:center}
+  .menu-btn svg{display:block}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(640px 340px at 88% -6%,rgba(79,70,229,.10),transparent 65%),
+      radial-gradient(520px 300px at -8% 30%,rgba(14,165,164,.08),transparent 65%);
+  }
+  .hero-grid{
+    position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
+    padding:76px 0 64px;
+  }
+  .pill{
+    display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line-2);
+    border-radius:999px;background:#fff;font-size:13.5px;font-weight:700;color:var(--ink-2);box-shadow:var(--shadow-sm);
+  }
+  .pill .dot{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.16);flex:none}
+  .hero h1{font-size:clamp(40px,5.6vw,64px);font-weight:800;margin:24px 0 0}
+  .hero h1 .grad{background:linear-gradient(92deg,var(--accent) 10%,var(--accent-2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lede{margin-top:22px;font-size:19px;color:var(--muted);max-width:34em}
+  .hero .lede strong{color:var(--ink)}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-social{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14.5px;font-weight:700}
+  .hero-social a{color:var(--ink-2);display:inline-flex;align-items:center;gap:7px;min-height:36px}
+  .hero-social a:hover{color:var(--accent)}
+  .stats{
+    position:relative;display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);padding:30px 0 8px;margin-bottom:56px;
+  }
+  .stat{padding:0 22px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat b{font-family:"Sora",sans-serif;font-size:34px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.1}
+  .stat span{color:var(--muted);font-size:14px;font-weight:600}
+
+  /* Waveform product panel */
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
+    padding:22px;position:relative;
+  }
+  .panel-head{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .panel-head .app-ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;flex:none}
+  .panel-head b{font-family:"Sora",sans-serif;font-size:16.5px;display:block;line-height:1.25}
+  .panel-head span{font-size:13px;color:var(--muted);font-weight:600}
+  .live-badge{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.08em;color:#15803d;background:#dcfce7;border:1px solid #bbf7d0;padding:5px 10px;border-radius:999px;white-space:nowrap}
+  .wave-box{margin-top:18px;background:var(--dark);border-radius:16px;padding:18px 16px 14px;position:relative;overflow:hidden}
+  .wave-box canvas{display:block;width:100%;height:150px}
+  .wave-labels{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:#93a5c4;margin-top:10px;letter-spacing:.04em}
+  .wave-controls{display:flex;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px}
+  .seg button{
+    border:0;background:transparent;font-family:"Manrope",sans-serif;font-weight:700;font-size:14px;
+    color:var(--muted);padding:9px 16px;border-radius:9px;cursor:pointer;min-height:40px;
+  }
+  .seg button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+  .play-btn{
+    margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;
+    border-radius:12px;border:1px solid var(--line-2);background:#fff;font-family:"Manrope",sans-serif;
+    font-weight:700;font-size:14.5px;color:var(--ink);cursor:pointer;
+  }
+  .play-btn:hover{border-color:var(--ink)}
+  .panel-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font-size:13px;font-weight:700;color:var(--ink-2);background:var(--panel);border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+  .chip.accent{background:var(--accent-soft);border-color:#d9dbfb;color:var(--accent)}
+  .panel-note{margin-top:14px;font-size:13.5px;color:var(--faint);font-weight:600}
+
+  /* Shipped strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+  .strip-in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 34px;padding:20px 0}
+  .strip .lbl{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600}
+  .strip a{font-family:"Sora",sans-serif;font-weight:700;font-size:16px;color:var(--ink-2);min-height:36px;display:inline-flex;align-items:center;gap:6px}
+  .strip a:hover{color:var(--accent);text-decoration:none}
+  .strip .plain{font-family:"Sora",sans-serif;font-weight:700;font-size:16px;color:var(--ink-2)}
+
+  /* ---------- Sections ---------- */
+  section{padding:92px 0}
+  .sec-head{max-width:720px;margin-bottom:48px}
+  .sec-head .kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .sec-head h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-top:14px}
+  .sec-head p{margin-top:16px;color:var(--muted);font-size:18px}
+
+  /* Featured dark */
+  .featured{background:var(--dark);color:#e8edf7;position:relative;overflow:hidden}
+  .featured::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(760px 420px at 85% 0%,rgba(79,70,229,.32),transparent 62%),
+               radial-gradient(560px 360px at 0% 100%,rgba(14,165,164,.18),transparent 62%);
+  }
+  .featured .wrap{position:relative}
+  .featured .sec-head p{color:#a7b4cc}
+  .featured .kicker{color:#8ab4ff}
+  .feat-top{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between;margin-bottom:44px}
+  .feat-top .sec-head{margin-bottom:0}
+  .btn-light{background:#fff;color:var(--ink)}
+  .btn-light:hover{background:#e8edf7}
+  .flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;gap:0;margin-bottom:52px}
+  .flow-node{background:rgba(255,255,255,.04);border:1px solid var(--dark-line);border-radius:16px;padding:20px}
+  .flow-node .step{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#8ab4ff;font-weight:600;text-transform:uppercase}
+  .flow-node b{font-family:"Sora",sans-serif;display:block;margin-top:8px;font-size:16.5px;color:#fff;line-height:1.3}
+  .flow-node p{font-size:14px;color:#a7b4cc;margin-top:7px;line-height:1.55}
+  .flow-arrow{display:grid;place-items:center;padding:0 10px;color:#5f74a3;font-size:20px}
+  .feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--dark-line);border:1px solid var(--dark-line);border-radius:20px;overflow:hidden}
+  .feat-cell{background:var(--dark-2);padding:30px}
+  .feat-cell h3{font-size:19px;color:#fff;display:flex;align-items:center;gap:11px}
+  .feat-cell h3 .ic{width:38px;height:38px;border-radius:10px;background:rgba(99,102,241,.18);border:1px solid rgba(129,140,248,.35);display:grid;place-items:center;flex:none}
+  .feat-cell ul{margin:16px 0 0;padding:0;list-style:none}
+  .feat-cell li{position:relative;padding-left:24px;color:#b9c4da;font-size:15.5px;margin-top:9px;line-height:1.6}
+  .feat-cell li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border-radius:2px;background:var(--accent-2)}
+  .feat-cell li strong{color:#fff}
+  .feat-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .feat-meta .chip{background:rgba(255,255,255,.05);border-color:var(--dark-line);color:#cdd8ee}
+  .feat-meta .chip b{color:#fff}
+
+  /* Projects editorial rows */
+  .proj-list{border-top:1px solid var(--line)}
+  .proj{
+    display:grid;grid-template-columns:86px 1fr 340px;gap:36px;padding:44px 0;
+    border-bottom:1px solid var(--line);align-items:start;
+  }
+  .proj .idx{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;color:var(--faint);padding-top:8px}
+  .proj .tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .proj h3{font-size:clamp(24px,3vw,31px);font-weight:800;margin-top:10px}
+  .proj h3 a{color:var(--ink)}
+  .proj h3 a:hover{color:var(--accent);text-decoration:none}
+  .proj .desc{color:var(--muted);margin-top:13px;max-width:38em}
+  .proj .points{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .proj .points li{position:relative;padding-left:24px;color:var(--ink-2);font-size:15.5px}
+  .proj .points li::before{content:"";position:absolute;left:2px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+  .proj .side{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .proj .side .lbl{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);font-weight:600}
+  .proj .side .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .proj .visit{margin-top:18px;display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:15px;min-height:36px}
+  .qr{margin-top:16px;display:flex;align-items:center;gap:14px}
+  .qr svg{flex:none;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .qr p{font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.5}
+
+  /* What I do */
+  .services{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow-sm)}
+  .svc .num{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--accent);font-size:14px}
+  .svc h3{font-size:20px;margin-top:14px}
+  .svc p{color:var(--muted);font-size:15.5px;margin-top:11px}
+  .svc .proof{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line-2);font-size:14px;font-weight:700;color:var(--ink-2)}
+  .svc .proof span{color:var(--accent-2)}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+  .about-copy p{color:var(--ink-2);font-size:18px;margin-top:18px}
+  .about-copy p:first-child{margin-top:0}
+  .about-copy strong{color:var(--ink)}
+  .facts{border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm)}
+  .facts .f-head{display:flex;align-items:center;gap:14px;padding:22px;background:var(--ink);color:#fff}
+  .facts .f-head .mark{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;font-size:19px;flex:none}
+  .facts .f-head b{font-family:"Sora",sans-serif;font-size:18px;display:block;line-height:1.3}
+  .facts .f-head span{font-size:13.5px;color:#a7b4cc;font-weight:600}
+  .facts dl{margin:0}
+  .facts .row{display:flex;justify-content:space-between;gap:20px;padding:16px 22px;border-top:1px solid var(--line);font-size:15px}
+  .facts .row:first-child{border-top:0}
+  .facts dt{color:var(--muted);font-weight:700;flex:none}
+  .facts dd{margin:0;font-weight:700;color:var(--ink);text-align:right}
+
+  /* Skills */
+  .skills{padding-top:0}
+  .skill-rows{border-top:1px solid var(--line)}
+  .skill-row{display:grid;grid-template-columns:280px 1fr;gap:36px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+  .skill-row h3{font-size:18px}
+  .skill-row .hint{color:var(--muted);font-size:14.5px;margin-top:6px}
+  .skill-row .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .skill-row .chip{font-size:14px;padding:9px 14px;background:#fff}
+  .skill-row .chip:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* Timeline */
+  .timeline-sec{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tl{position:relative;margin-left:8px;padding-left:38px}
+  .tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--accent-2));border-radius:2px;opacity:.35}
+  .tl-item{position:relative;padding:0 0 38px}
+  .tl-item:last-child{padding-bottom:4px}
+  .tl-item::before{content:"";position:absolute;left:-38px;top:7px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--accent)}
+  .tl-item .when{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--accent);text-transform:uppercase}
+  .tl-item h3{font-size:20px;margin-top:7px}
+  .tl-item .where{font-weight:700;color:var(--muted);font-size:15px;margin-top:3px}
+  .tl-item p{color:var(--muted);margin-top:9px;max-width:46em;font-size:15.5px}
+  .tl-badge{display:inline-block;margin-left:10px;vertical-align:2px;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.08em;padding:4px 9px;border-radius:999px;background:#fef3c7;color:#92400e;border:1px solid #fde68a;text-transform:uppercase}
+  .tl-badge.done{background:#dcfce7;color:#166534;border-color:#bbf7d0}
+
+  /* Contact */
+  .contact-panel{
+    background:linear-gradient(135deg,#141d38,var(--dark) 55%);color:#fff;border-radius:28px;
+    padding:clamp(36px,6vw,68px);position:relative;overflow:hidden;box-shadow:var(--shadow);
+  }
+  .contact-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 92% 0%,rgba(79,70,229,.45),transparent 62%),radial-gradient(460px 300px at 0% 110%,rgba(14,165,164,.28),transparent 62%);pointer-events:none}
+  .contact-panel>*{position:relative}
+  .contact-panel .kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8ab4ff}
+  .contact-panel h2{font-size:clamp(32px,4.6vw,50px);font-weight:800;margin-top:16px;max-width:16em}
+  .contact-panel p{color:#a7b4cc;margin-top:18px;font-size:18px;max-width:38em}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .btn-outline-light{background:transparent;color:#fff;border-color:#3b4c74}
+  .btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+  .copy-note{margin-top:16px;font-size:14px;color:#8ab4ff;font-weight:700;min-height:22px}
+  .contact-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:26px;padding-top:26px;border-top:1px solid var(--dark-line);font-weight:700;font-size:15px}
+  .contact-links a{color:#cdd8ee;display:inline-flex;align-items:center;gap:7px;min-height:36px}
+  .contact-links a:hover{color:#fff}
+
+  footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .foot-in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14.5px;font-weight:600}
+  .foot-in nav{display:flex;gap:6px 22px;flex-wrap:wrap}
+  .foot-in a{color:var(--ink-2);min-height:36px;display:inline-flex;align-items:center}
+  .foot-in a:hover{color:var(--accent)}
+
+  /* Reveal — content is visible by default; animation only enhances */
+  .reveal.in{animation:fadeUp .6s ease both}
+  @keyframes fadeUp{from{opacity:.25;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1020px){
+    .hero-grid{grid-template-columns:1fr;gap:44px;padding-top:56px}
+    .panel{max-width:640px}
+    .proj{grid-template-columns:56px 1fr}
+    .proj .side{grid-column:2}
+    .flow{grid-template-columns:1fr 1fr;gap:14px}
+    .flow-arrow{display:none}
+    .about-grid{grid-template-columns:1fr;gap:44px}
+    .svc-grid{grid-template-columns:1fr}
+    .svc{max-width:640px}
+  }
+  @media (max-width:760px){
+    body{font-size:16px}
+    section{padding:64px 0}
+    .wrap{padding:0 18px}
+    nav.links{
+      display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:2px;
+      background:#fff;border-bottom:1px solid var(--line);padding:12px 18px 18px;box-shadow:var(--shadow-sm);
+    }
+    nav.links.open{display:flex}
+    nav.links a{padding:13px 12px;font-size:16px}
+    .menu-btn{display:grid}
+    .nav-cta{display:none}
+    .brand small{display:none}
+    .stats{grid-template-columns:1fr 1fr;gap:26px 0}
+    .stat{padding:0 16px}
+    .stat:nth-child(odd){border-left:0;padding-left:0}
+    .stat b{font-size:29px}
+    .feat-grid{grid-template-columns:1fr}
+    .flow{grid-template-columns:1fr}
+    .proj{grid-template-columns:1fr;gap:14px;padding:36px 0}
+    .proj .idx{padding-top:0}
+    .proj .side{grid-column:auto}
+    .skill-row{grid-template-columns:1fr;gap:16px}
+    .hero-ctas .btn{flex:1 1 100%}
+    .play-btn{margin-left:0}
+    .facts .row{flex-direction:column;gap:2px}
+    .facts dd{text-align:left}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal.in{animation:none}
+    .btn{transition:none}
+  }
+  @media print{
+    header.nav,.menu-btn,.wave-controls,.contact-actions,.copy-note{display:none!important}
+    section{padding:36px 0}
+    .featured,.contact-panel,.wave-box{background:#fff!important;color:#000}
+    .featured .sec-head p,.feat-cell li,.feat-node p,.contact-panel p{color:#333}
+    .feat-cell,.flow-node{background:#fff;border-color:#ccc}
+    .feat-cell h3,.flow-node b,.contact-panel h2{color:#000}
+    a{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Muneeb Ur Rehman — home">
+      <span class="mark" aria-hidden="true">MR</span>
+      <span>Muneeb Ur Rehman<small>Software Engineer · Haripur, Pakistan</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b1220" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="navLinks" aria-label="Main">
+      <a href="#flagship">Flagship</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#timeline">Timeline</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><span class="dot" aria-hidden="true"></span> Open to internships, junior roles &amp; freelance work</span>
+        <h1>I build products people <span class="grad">actually use.</span></h1>
+        <p class="lede">I&rsquo;m <strong>Muneeb Ur Rehman</strong>, a final-year BS Software Engineering student at the University of Haripur. While finishing my degree, I designed, shipped and still run <strong>Noise Reducer AI</strong> — a live web product, a self-hosted AI inference API, and an Android app published on Google Play — plus two live SEO websites.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-accent" href="#flagship">See the flagship product
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/muneeb-swe" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>
+            github.com/muneeb-swe
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="mailto:immuneebofficial@gmail.com">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            immuneebofficial@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/muneeb-ur--rehman/" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://noisereducerai.com" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
+            noisereducerai.com
+          </a>
+        </div>
+      </div>
+
+      <div class="panel" aria-label="Noise Reducer AI product preview">
+        <div class="panel-head">
+          <span class="app-ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
+          </span>
+          <span><b>Noise Reducer AI</b><span>AI background-noise removal · web + Android</span></span>
+          <span class="live-badge">● LIVE</span>
+        </div>
+        <div class="wave-box">
+          <canvas id="wave" width="560" height="150" role="img" aria-label="Animated audio waveform that switches between a noisy recording and the cleaned result"></canvas>
+          <div class="wave-labels"><span id="waveState">INPUT — NOISY RECORDING</span><span>DeepFilterNet</span></div>
+        </div>
+        <div class="wave-controls">
+          <div class="seg" role="group" aria-label="Waveform state">
+            <button type="button" id="btnBefore" aria-pressed="true">Before</button>
+            <button type="button" id="btnAfter" aria-pressed="false">After cleaning</button>
+          </div>
+          <button type="button" class="play-btn" id="playBtn" aria-pressed="false">
+            <svg id="playIcon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5-13-7.5Z"/></svg>
+            <span id="playLabel">Animate</span>
+          </button>
+        </div>
+        <div class="panel-chips">
+          <span class="chip accent">Self-hosted inference API</span>
+          <span class="chip">Flutter · Google Play</span>
+          <span class="chip">SafePay payments</span>
+          <span class="chip">Files up to 500 MB / 60 min</span>
+        </div>
+        <p class="panel-note">Try the toggle — that before/after is the whole product, running in production today.</p>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Key facts">
+      <div class="stat"><b>3</b><span>live websites I run</span></div>
+      <div class="stat"><b>1</b><span>app published on Google Play</span></div>
+      <div class="stat"><b>3.80</b><span>CGPA out of 4.00</span></div>
+      <div class="stat"><b>2027</b><span>graduating, BS Software Engineering</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <span class="lbl">Shipped &amp; running</span>
+    <a href="https://noisereducerai.com" target="_blank" rel="noopener">noisereducerai.com ↗</a>
+    <a href="https://polytranslators.com" target="_blank" rel="noopener">polytranslators.com ↗</a>
+    <a href="https://theelvishtranslator.com" target="_blank" rel="noopener">theelvishtranslator.com ↗</a>
+    <span class="plain">Noise Reducer AI on Google Play</span>
+  </div>
+</div>
+
+<!-- ================= FLAGSHIP ================= -->
+<section class="featured" id="flagship">
+  <div class="wrap">
+    <div class="feat-top reveal">
+      <div class="sec-head">
+        <span class="kicker">Flagship product</span>
+        <h2>Noise Reducer AI — built, launched, and still running</h2>
+        <p>Most student portfolios list concept projects. This one is a real product with real users: upload a noisy recording, get a clean one back — on the web or in the Android app, with one shared account balance.</p>
+      </div>
+      <a class="btn btn-light" href="https://noisereducerai.com" target="_blank" rel="noopener">Visit noisereducerai.com ↗</a>
+    </div>
+
+    <div class="flow reveal" aria-label="How Noise Reducer AI works">
+      <div class="flow-node">
+        <span class="step">Step 1 · Upload</span>
+        <b>Web or Android app</b>
+        <p>A user uploads audio or video — up to 500 MB and 60 minutes per file.</p>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <div class="flow-node">
+        <span class="step">Step 2 · Product layer</span>
+        <b>Custom WordPress plugin</b>
+        <p>PHP plugin handling accounts, Google sign-in, minute balances and SafePay payments.</p>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <div class="flow-node">
+        <span class="step">Step 3 · Inference</span>
+        <b>DeepFilterNet API</b>
+        <p>Python/FastAPI service I self-host on a Hetzner VPS behind nginx and systemd.</p>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <div class="flow-node">
+        <span class="step">Step 4 · Result</span>
+        <b>Clean audio back</b>
+        <p>The processed file returns to the same account — web and app balances stay in sync.</p>
+      </div>
+    </div>
+
+    <div class="feat-grid reveal">
+      <div class="feat-cell">
+        <h3><span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg></span>Web product</h3>
+        <ul>
+          <li><strong>Custom WordPress plugin (PHP)</strong> — not a page-builder site: accounts, minute balances and job handling are my own code.</li>
+          <li><strong>Google sign-in</strong> and <strong>SafePay payments</strong> wired into the balance system.</li>
+          <li>Growth driven by <strong>technical SEO</strong> — Search Console monitoring and keyword-led pages.</li>
+        </ul>
+      </div>
+      <div class="feat-cell">
+        <h3><span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>Inference API &amp; infrastructure</h3>
+        <ul>
+          <li><strong>DeepFilterNet</strong> served through a <strong>Python/FastAPI</strong> API I run myself on a <strong>Hetzner VPS</strong>.</li>
+          <li><strong>nginx + systemd</strong> in production, handling files up to <strong>500 MB / 60 minutes</strong>.</li>
+          <li>One backend serves both the website and the mobile app over REST.</li>
+        </ul>
+      </div>
+      <div class="feat-cell">
+        <h3><span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="2.1" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>Android app</h3>
+        <ul>
+          <li><strong>Flutter app published on Google Play</strong> — through store review, listing and release.</li>
+          <li><strong>AdMob rewarded ads</strong> with server-side verification, so rewards credit reliably.</li>
+          <li><strong>Balances shared with the web</strong> — buy minutes in one place, spend them in the other.</li>
+        </ul>
+      </div>
+      <div class="feat-cell">
+        <h3><span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16"/><path d="m7 14 4-4 3 3 5-6"/></svg></span>Growth &amp; operations</h3>
+        <ul>
+          <li><strong>Play listing optimisation</strong> — keyword research behind the store title and description.</li>
+          <li><strong>Search Console</strong> indexing and traffic work across all three of my websites.</li>
+          <li>Payments, ads, hosting and support — the unglamorous parts of shipping, handled end to end.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feat-meta reveal">
+      <span class="chip"><b>Stack:</b> PHP · Python · FastAPI · DeepFilterNet · Flutter</span>
+      <span class="chip"><b>Infra:</b> Hetzner VPS · nginx · systemd · Cloudflare</span>
+      <span class="chip"><b>Money:</b> SafePay · AdMob (SSV)</span>
+      <span class="chip"><b>Status:</b> Live on web + Google Play</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">More work</span>
+      <h2>Real projects, not placeholders</h2>
+      <p>Everything below is live, documented, or both — click through and check.</p>
+    </div>
+
+    <div class="proj-list">
+      <article class="proj reveal">
+        <div class="idx">/ 01</div>
+        <div>
+          <span class="tag">Final-year project · Security</span>
+          <h3><a href="https://github.com/muneeb-swe/attendx-fyp" target="_blank" rel="noopener">AttendX — proxy-proof attendance</a></h3>
+          <p class="desc">Attendance systems fail when one student marks another present. AttendX closes that hole by combining three checks that are hard to fake together, built with a teammate and documented in our thesis.</p>
+          <ul class="points">
+            <li><strong>Dynamic QR codes</strong> that rotate, so a screenshot shared with a friend is already expired.</li>
+            <li><strong>Biometric verification</strong> ties the mark to the person, not just the phone.</li>
+            <li><strong>Hardware-backed keys</strong> make the device credential resistant to copying.</li>
+          </ul>
+        </div>
+        <div class="side">
+          <span class="lbl">Built with</span>
+          <div class="tags">
+            <span class="chip">Biometric auth</span><span class="chip">Dynamic QR</span>
+            <span class="chip">Hardware-backed keys</span><span class="chip">Cryptography</span>
+          </div>
+          <div class="qr">
+            <svg width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Stylised QR code motif">
+              <rect width="72" height="72" fill="#fff"/>
+              <g fill="#0b1220">
+                <rect x="6" y="6" width="18" height="18" rx="3"/><rect x="48" y="6" width="18" height="18" rx="3"/><rect x="6" y="48" width="18" height="18" rx="3"/>
+              </g>
+              <g fill="#fff"><rect x="10" y="10" width="10" height="10" rx="2"/><rect x="52" y="10" width="10" height="10" rx="2"/><rect x="10" y="52" width="10" height="10" rx="2"/></g>
+              <g fill="#4f46e5"><rect x="13" y="13" width="4" height="4"/><rect x="55" y="13" width="4" height="4"/><rect x="13" y="55" width="4" height="4"/></g>
+              <g fill="#0b1220">
+                <rect x="30" y="6" width="5" height="5"/><rect x="39" y="11" width="5" height="5"/><rect x="30" y="18" width="5" height="5"/>
+                <rect x="6" y="30" width="5" height="5"/><rect x="16" y="36" width="5" height="5"/><rect x="27" y="29" width="6" height="6"/>
+                <rect x="38" y="33" width="5" height="5"/><rect x="49" y="28" width="5" height="5"/><rect x="60" y="35" width="5" height="5"/>
+                <rect x="31" y="44" width="5" height="5"/><rect x="43" y="47" width="6" height="6"/><rect x="56" y="44" width="5" height="5"/>
+                <rect x="30" y="58" width="5" height="5"/><rect x="42" y="61" width="5" height="5"/><rect x="55" y="57" width="6" height="6"/><rect x="63" y="63" width="4" height="4"/>
+              </g>
+            </svg>
+            <p>A fresh code every few seconds —<br/>nothing to screenshot, nothing to share.</p>
+          </div>
+          <a class="visit" href="https://github.com/muneeb-swe/attendx-fyp" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="idx">/ 02</div>
+        <div>
+          <span class="tag">Live website · SEO</span>
+          <h3><a href="https://polytranslators.com" target="_blank" rel="noopener">PolyTranslators</a></h3>
+          <p class="desc">A live translator-tools website I run end to end: site structure, content strategy, and the technical SEO that keeps it indexed and earning traffic.</p>
+          <ul class="points">
+            <li><strong>Structure &amp; content strategy</strong> built around search intent, page by page.</li>
+            <li><strong>Search Console</strong> indexing and traffic-recovery work when rankings move.</li>
+            <li><strong>Core Web Vitals</strong> kept in check so pages stay fast on real devices.</li>
+          </ul>
+        </div>
+        <div class="side">
+          <span class="lbl">Focus</span>
+          <div class="tags">
+            <span class="chip">Technical SEO</span><span class="chip">Content strategy</span>
+            <span class="chip">Search Console</span><span class="chip">Core Web Vitals</span>
+          </div>
+          <a class="visit" href="https://polytranslators.com" target="_blank" rel="noopener">polytranslators.com ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="idx">/ 03</div>
+        <div>
+          <span class="tag">Live website · SEO</span>
+          <h3><a href="https://theelvishtranslator.com" target="_blank" rel="noopener">The Elvish Translator</a></h3>
+          <p class="desc">A niche translator site with the same operating discipline: clean structure, intent-led content, and steady technical-SEO maintenance.</p>
+          <ul class="points">
+            <li><strong>Indexing &amp; traffic recovery</strong> through Search Console diagnosis, not guesswork.</li>
+            <li><strong>Content strategy</strong> matched to what searchers actually type.</li>
+            <li><strong>Performance</strong> monitored against Core Web Vitals thresholds.</li>
+          </ul>
+        </div>
+        <div class="side">
+          <span class="lbl">Focus</span>
+          <div class="tags">
+            <span class="chip">Technical SEO</span><span class="chip">Rank Math</span>
+            <span class="chip">Search Console</span><span class="chip">WordPress</span>
+          </div>
+          <a class="visit" href="https://theelvishtranslator.com" target="_blank" rel="noopener">theelvishtranslator.com ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">What I do</span>
+      <h2>Three things, done in production</h2>
+      <p>Not a list of tutorials completed — each of these is something I already run for real users.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <span class="num">01</span>
+        <h3>Product engineering</h3>
+        <p>End-to-end web products: custom WordPress/PHP backends, accounts, balances, payments and third-party sign-in — designed, built and maintained by one person.</p>
+        <p class="proof"><span>Proof:</span> Noise Reducer AI, live with SafePay + Google sign-in.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="num">02</span>
+        <h3>Mobile apps &amp; APIs</h3>
+        <p>Flutter Android apps backed by REST APIs I host myself — Python/FastAPI services on a Linux VPS with nginx, systemd and Cloudflare in front.</p>
+        <p class="proof"><span>Proof:</span> Google Play release with AdMob SSV and shared web balances.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="num">03</span>
+        <h3>SEO &amp; growth</h3>
+        <p>Technical SEO, content strategy and store-listing optimisation — keyword research, Rank Math, Search Console indexing and traffic recovery.</p>
+        <p class="proof"><span>Proof:</span> three live websites plus a Play Store listing, all search-driven.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">About</span>
+      <h2>A student who ships like it&rsquo;s a job</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I&rsquo;m in my final year of a <strong>BS in Software Engineering at the University of Haripur</strong> (CGPA 3.80/4.00, graduating 2027). Instead of waiting for a first job to learn how production works, I built something people pay for and kept it running.</p>
+        <p><strong>Noise Reducer AI</strong> taught me the parts of engineering classrooms skip: a self-hosted AI inference API that has to stay up, payments that must credit exactly once, an app-store review to pass, ad rewards verified on the server, and users who notice immediately when something breaks. I handle all of it — code, infrastructure, SEO and support.</p>
+        <p>Alongside the product, I run <strong>two live SEO websites</strong> and have done <strong>freelance SEO and blogging since July 2025</strong>. I&rsquo;m also training in <strong>software testing</strong> (manual, API and automation) through the PSEB programme with Strings Technologies — because shipping fast matters less than shipping correctly.</p>
+        <p>I&rsquo;m now looking for an <strong>internship, a junior role, or freelance product/SEO work</strong> where that production experience counts from day one.</p>
+      </div>
+      <aside class="facts reveal" aria-label="Quick facts">
+        <div class="f-head">
+          <span class="mark" aria-hidden="true">MR</span>
+          <span><b>Muneeb Ur Rehman</b><span>Software engineer &amp; product builder</span></span>
+        </div>
+        <dl>
+          <div class="row"><dt>Location</dt><dd>Haripur, Pakistan</dd></div>
+          <div class="row"><dt>Degree</dt><dd>BS Software Engineering, 2027</dd></div>
+          <div class="row"><dt>University</dt><dd>University of Haripur</dd></div>
+          <div class="row"><dt>CGPA</dt><dd>3.80 / 4.00</dd></div>
+          <div class="row"><dt>Focus</dt><dd>Products, APIs &amp; SEO</dd></div>
+          <div class="row"><dt>Languages</dt><dd>Urdu (native) · English</dd></div>
+          <div class="row"><dt>Status</dt><dd>Open to opportunities</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Skills</span>
+      <h2>The stack behind the work</h2>
+      <p>Grouped by where each tool actually earns its place in my projects.</p>
+    </div>
+    <div class="skill-rows reveal">
+      <div class="skill-row">
+        <div><h3>Languages</h3><p class="hint">Across web, API, app and coursework.</p></div>
+        <div class="tags">
+          <span class="chip">Python</span><span class="chip">PHP</span><span class="chip">Dart</span>
+          <span class="chip">JavaScript</span><span class="chip">C++</span><span class="chip">HTML / CSS</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div><h3>Frameworks &amp; platforms</h3><p class="hint">What the live products are built on.</p></div>
+        <div class="tags">
+          <span class="chip">Flutter</span><span class="chip">WordPress</span>
+          <span class="chip">FastAPI</span><span class="chip">Node.js</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div><h3>Infrastructure &amp; APIs</h3><p class="hint">Self-hosted, in production, on call.</p></div>
+        <div class="tags">
+          <span class="chip">Linux VPS</span><span class="chip">nginx</span><span class="chip">systemd</span>
+          <span class="chip">Cloudflare</span><span class="chip">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div><h3>Growth &amp; monetisation</h3><p class="hint">How the products get found and paid.</p></div>
+        <div class="tags">
+          <span class="chip">Technical SEO</span><span class="chip">Google Search Console</span>
+          <span class="chip">Rank Math</span><span class="chip">AdMob</span>
+          <span class="chip">SafePay</span><span class="chip">Google OAuth</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div><h3>Tools</h3><p class="hint">Daily drivers.</p></div>
+        <div class="tags">
+          <span class="chip">Git</span><span class="chip">GitHub</span>
+          <span class="chip">VS Code</span><span class="chip">Android Studio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section class="timeline-sec" id="timeline">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Education &amp; training</span>
+      <h2>The road so far</h2>
+    </div>
+    <div class="tl reveal">
+      <div class="tl-item">
+        <span class="when">Feb 2023 — Jan 2027</span>
+        <h3>BS Software Engineering</h3>
+        <p class="where">University of Haripur · Haripur, Pakistan</p>
+        <p>CGPA 3.80/4.00. Final-year project: AttendX, a proxy-proof attendance system using dynamic QR codes, biometric verification and hardware-backed keys.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Jul 2025 — Present</span>
+        <h3>Freelance SEO &amp; Blogging</h3>
+        <p class="where">Self-employed · Remote</p>
+        <p>Keyword research, SEO-optimised WordPress content, Rank Math audits and Search Console tracking — including optimising noisereducerai.com and its Play Store listing.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Nov 2025</span>
+        <h3>SEO &amp; Blogging <span class="tl-badge done">Completed</span></h3>
+        <p class="where">iSkills</p>
+        <p>Structured training in keyword research, on-page SEO and content that ranks — applied directly to my three live websites.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">In progress</span>
+        <h3>Automation &amp; Software Testing <span class="tl-badge">In progress</span></h3>
+        <p class="where">PSEB programme · Strings Technologies</p>
+        <p>Manual, API and automation testing — the quality side of shipping, to match the building side.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <span class="kicker">Contact</span>
+      <h2>Let&rsquo;s build something people actually use.</h2>
+      <p>I&rsquo;m open to internships, junior software roles, and freelance product or SEO work. The fastest way to reach me is email — I read everything.</p>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="mailto:immuneebofficial@gmail.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          immuneebofficial@gmail.com
+        </a>
+        <button class="btn btn-outline-light" type="button" id="copyEmail">Copy email address</button>
+      </div>
+      <p class="copy-note" id="copyNote" role="status" aria-live="polite"></p>
+      <div class="contact-links">
+        <a href="https://github.com/muneeb-swe" target="_blank" rel="noopener">GitHub · @muneeb-swe ↗</a>
+        <a href="https://www.linkedin.com/in/muneeb-ur--rehman/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://noisereducerai.com" target="_blank" rel="noopener">Noise Reducer AI ↗</a>
+        <a href="https://github.com/muneeb-swe/attendx-fyp" target="_blank" rel="noopener">AttendX on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>© <span id="year">2026</span> Muneeb Ur Rehman · Haripur, Pakistan</span>
+    <nav aria-label="Footer">
+      <a href="#flagship">Flagship</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#top">Back to top ↑</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById("menuBtn");
+  var navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", function () {
+    var open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+  navLinks.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* Copy email */
+  var copyBtn = document.getElementById("copyEmail");
+  var copyNote = document.getElementById("copyNote");
+  copyBtn.addEventListener("click", function () {
+    var email = "immuneebofficial@gmail.com";
+    function done(ok) {
+      copyNote.textContent = ok ? "Copied — paste it into your mail app." : "Copy didn't work here — the address is " + email;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { done(document.execCommand("copy")); } catch (err) { done(false); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Reveal on scroll */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  document.getElementById("year").textContent = String(new Date().getFullYear());
+
+  /* ---------- Waveform demo ---------- */
+  var canvas = document.getElementById("wave");
+  var ctx = canvas.getContext("2d");
+  var btnBefore = document.getElementById("btnBefore");
+  var btnAfter = document.getElementById("btnAfter");
+  var playBtn = document.getElementById("playBtn");
+  var playLabel = document.getElementById("playLabel");
+  var playIcon = document.getElementById("playIcon");
+  var waveState = document.getElementById("waveState");
+
+  var mode = "before";        /* "before" | "after" */
+  var blend = 0;              /* 0 = noisy, 1 = clean (animated) */
+  var blendTarget = 0;
+  var playing = false;
+  var phase = 0;
+  var raf = null;
+  var lastT = 0;
+
+  /* Stable per-bar noise so the shape doesn't flicker randomly */
+  var BARS = 72;
+  var noiseSeed = [];
+  var s = 42;
+  for (var i = 0; i < BARS; i++) {
+    s = (s * 1103515245 + 12345) % 2147483648;
+    noiseSeed.push(s / 2147483648);
+  }
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+
+  function barHeight(i, t) {
+    var x = i / (BARS - 1);
+    /* Clean voice: smooth envelope with gentle syllable bumps */
+    var envelope = Math.sin(x * Math.PI) * 0.72 + 0.18;
+    var syllable = 0.62 + 0.38 * Math.sin(x * 22 + Math.sin(x * 7) * 2);
+    var clean = envelope * syllable;
+    if (playing) clean *= 0.82 + 0.18 * Math.sin(t * 5 + i * 0.55);
+    /* Noisy: same voice buried under a jagged noise floor */
+    var jitter = playing ? Math.sin(t * 17 + i * 2.7) * 0.10 : 0;
+    var noisy = Math.min(1, clean * 0.55 + 0.16 + noiseSeed[i] * 0.52 + jitter);
+    return noisy + (clean - noisy) * blend;
+  }
+
+  function draw() {
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    ctx.clearRect(0, 0, w, h);
+    var mid = h / 2;
+    /* centre line */
+    ctx.strokeStyle = "rgba(147,165,196,.25)";
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(0, mid); ctx.lineTo(w, mid); ctx.stroke();
+
+    var slot = w / BARS;
+    var barW = Math.max(2.5, slot * 0.52);
+    for (var i = 0; i < BARS; i++) {
+      var amp = barHeight(i, phase) * (h * 0.46);
+      var x = i * slot + (slot - barW) / 2;
+      /* Colour cross-fades from warning amber-grey (noise) to indigo/teal (clean) */
+      var grad = ctx.createLinearGradient(0, mid - amp, 0, mid + amp);
+      var noisyCol = "rgba(251,146,60,.92)", noisyCol2 = "rgba(148,163,184,.75)";
+      var cleanCol = "#818cf8", cleanCol2 = "#2dd4bf";
+      grad.addColorStop(0, blend > 0.5 ? cleanCol : noisyCol);
+      grad.addColorStop(1, blend > 0.5 ? cleanCol2 : noisyCol2);
+      ctx.fillStyle = grad;
+      ctx.globalAlpha = 0.45 + 0.55 * Math.max(blend, 1 - blend);
+      var r = Math.min(barW / 2, 3);
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(x, mid - amp, barW, amp * 2, r);
+      else ctx.rect(x, mid - amp, barW, amp * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function tick(t) {
+    if (!lastT) lastT = t;
+    var dt = Math.min(0.05, (t - lastT) / 1000);
+    lastT = t;
+    if (playing) phase += dt;
+    if (Math.abs(blendTarget - blend) > 0.002) {
+      blend += (blendTarget - blend) * Math.min(1, dt * 5);
+    } else {
+      blend = blendTarget;
+    }
+    draw();
+    if (playing || blend !== blendTarget) {
+      raf = requestAnimationFrame(tick);
+    } else {
+      raf = null; lastT = 0;
+    }
+  }
+  function kick() { if (!raf) { lastT = 0; raf = requestAnimationFrame(tick); } }
+
+  function setMode(next) {
+    mode = next;
+    blendTarget = next === "after" ? 1 : 0;
+    btnBefore.setAttribute("aria-pressed", String(next === "before"));
+    btnAfter.setAttribute("aria-pressed", String(next === "after"));
+    waveState.textContent = next === "after" ? "OUTPUT — CLEAN VOICE" : "INPUT — NOISY RECORDING";
+    if (reduced) { blend = blendTarget; draw(); } else { kick(); }
+  }
+  btnBefore.addEventListener("click", function () { setMode("before"); });
+  btnAfter.addEventListener("click", function () { setMode("after"); });
+
+  playBtn.addEventListener("click", function () {
+    playing = !playing;
+    playBtn.setAttribute("aria-pressed", String(playing));
+    playLabel.textContent = playing ? "Pause" : "Animate";
+    playIcon.innerHTML = playing
+      ? '<rect x="5" y="4.5" width="5" height="15" rx="1"/><rect x="14" y="4.5" width="5" height="15" rx="1"/>'
+      : '<path d="M7 4.5v15l13-7.5-13-7.5Z"/>';
+    if (playing) kick(); else draw();
+  });
+
+  window.addEventListener("resize", resize);
+  resize();
+
+  /* Gentle auto-demo: flip to "after" once when the panel is first seen */
+  if (!reduced && "IntersectionObserver" in window) {
+    var demoDone = false;
+    var demoIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && !demoDone) {
+          demoDone = true;
+          setTimeout(function () { if (mode === "before") setMode("after"); }, 1400);
+          demoIO.disconnect();
+        }
+      });
+    }, { threshold: 0.5 });
+    demoIO.observe(canvas);
+  }
+})();
+</script>
+</body>
+</html>
