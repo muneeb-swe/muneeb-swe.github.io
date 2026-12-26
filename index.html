@@ -92,7 +92,7 @@
     box-shadow:0 8px 18px -8px rgba(79,70,229,.7);
   }
   .brand .mark img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-  .hero-visual{position:relative;padding:18px 0}
+  .hero-visual{position:relative;padding:18px 0;margin-top:-44px}
   .hero-visual::before{
     content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     width:392px;height:392px;border-radius:50%;border:2px dashed rgba(79,70,229,.35);
@@ -104,7 +104,7 @@
     box-shadow:0 0 0 4px var(--accent),0 30px 60px -20px rgba(79,70,229,.45);background:#eef0fe;
   }
   .featured .panel{max-width:800px;margin:0 auto 56px;text-align:left}
-  .facts .photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block}
+  .facts .photo{width:min(74%,340px);aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;margin:26px auto 0;border-radius:18px}
   .brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.02em}
   nav.links{display:flex;gap:4px;margin-left:auto}
   nav.links a{color:var(--ink-2);font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
@@ -343,6 +343,7 @@
   /* ---------- Responsive ---------- */
   @media (max-width:1020px){
     .hero-grid{grid-template-columns:1fr;gap:44px;padding-top:56px}
+    .hero-visual{margin-top:-16px}
     .panel{max-width:640px}
     .proj{grid-template-columns:56px 1fr}
     .proj .side{grid-column:2}
