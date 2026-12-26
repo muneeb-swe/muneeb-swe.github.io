@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<link rel="icon" type="image/jpeg" href="favicon.jpg?v=2" />
-<link rel="apple-touch-icon" href="favicon.jpg?v=2" />
+<link rel="icon" type="image/jpeg" href="favicon.jpg?v=3" />
+<link rel="apple-touch-icon" href="favicon.jpg?v=3" />
 <title>Muneeb Ur Rehman — Software Engineer &amp; Product Builder</title>
 <meta name="description" content="Portfolio of Muneeb Ur Rehman, BS Software Engineering student at the University of Haripur (CGPA 3.80). Builder of Noise Reducer AI — a live web product, self-hosted DeepFilterNet API and Google Play app — plus two live SEO websites and AttendX." />
 <meta name="author" content="Muneeb Ur Rehman" />
@@ -92,10 +92,18 @@
     box-shadow:0 8px 18px -8px rgba(79,70,229,.7);
   }
   .brand .mark img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-  .hero-photo{
-    position:absolute;top:-38px;right:22px;width:76px;height:76px;border-radius:50%;
-    object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:var(--shadow);z-index:2;background:#eef0fe;
+  .hero-visual{position:relative}
+  .hero-visual::before{
+    content:"";position:absolute;top:-18px;left:50%;transform:translateX(-50%);
+    width:284px;height:284px;border-radius:50%;border:2px dashed rgba(79,70,229,.35);
+    background:radial-gradient(circle at 50% 40%,rgba(79,70,229,.12),rgba(14,165,164,.06) 70%,transparent);
   }
+  .hero-photo{
+    position:relative;z-index:2;display:block;margin:0 auto;width:248px;height:248px;border-radius:50%;
+    object-fit:cover;object-position:top;border:8px solid #fff;
+    box-shadow:0 0 0 4px var(--accent),0 30px 60px -20px rgba(79,70,229,.45);background:#eef0fe;
+  }
+  .hero-visual .panel{margin-top:-56px;padding-top:78px}
   .facts .photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block}
   .brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.02em}
   nav.links{display:flex;gap:4px;margin-left:auto}
@@ -158,7 +166,7 @@
     background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
     padding:22px;position:relative;
   }
-  .panel-head{display:flex;align-items:center;gap:12px;padding-bottom:16px;padding-right:104px;border-bottom:1px solid var(--line)}
+  .panel-head{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
   .panel-head .app-ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;flex:none}
   .panel-head b{font-family:"Sora",sans-serif;font-size:16.5px;display:block;line-height:1.25}
   .panel-head span{font-size:13px;color:var(--muted);font-weight:600}
@@ -369,8 +377,9 @@
     .skill-row{grid-template-columns:1fr;gap:16px}
     .hero-ctas .btn{flex:1 1 100%}
     .play-btn{margin-left:0}
-    .hero-photo{width:64px;height:64px;top:-32px;right:16px}
-    .panel-head{padding-right:88px}
+    .hero-photo{width:196px;height:196px}
+    .hero-visual::before{width:228px;height:228px;top:-14px}
+    .hero-visual .panel{margin-top:-44px;padding-top:62px}
     .panel-head span{font-size:12px}
     .facts .row{flex-direction:column;gap:2px}
     .facts dd{text-align:left}
@@ -396,7 +405,7 @@
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Muneeb Ur Rehman — home">
-      <span class="mark"><img src="avatar.jpg" alt="" width="38" height="38" /></span>
+      <span class="mark"><img src="avatar.jpg?v=3" alt="" width="38" height="38" /></span>
       <span>Muneeb Ur Rehman<small>Software Engineer · Haripur, Pakistan</small></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
@@ -451,8 +460,9 @@
         </div>
       </div>
 
+      <div class="hero-visual">
+        <img class="hero-photo" src="avatar.jpg?v=3" alt="Portrait of Muneeb Ur Rehman" width="248" height="248" />
       <div class="panel" aria-label="Noise Reducer AI product preview">
-        <img class="hero-photo" src="avatar.jpg" alt="Portrait of Muneeb Ur Rehman" width="104" height="104" />
         <div class="panel-head">
           <span class="app-ic" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
@@ -481,6 +491,7 @@
           <span class="chip">Files up to 500 MB / 60 min</span>
         </div>
         <p class="panel-note">Try the toggle — that before/after is the whole product, running in production today.</p>
+      </div>
       </div>
     </div>
 
@@ -728,9 +739,9 @@
         <p>I&rsquo;m now looking for an <strong>internship, a junior role, or freelance product/SEO work</strong> where that production experience counts from day one.</p>
       </div>
       <aside class="facts reveal" aria-label="Quick facts">
-        <img class="photo" src="portrait.jpg" alt="Muneeb Ur Rehman in a navy three-piece suit" width="1200" height="1500" loading="lazy" />
+        <img class="photo" src="portrait.jpg?v=3" alt="Muneeb Ur Rehman in a navy three-piece suit" width="1200" height="1500" loading="lazy" />
         <div class="f-head">
-          <span class="mark"><img src="avatar.jpg" alt="" width="52" height="52" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:14px;display:block" /></span>
+          <span class="mark"><img src="avatar.jpg?v=3" alt="" width="52" height="52" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:14px;display:block" /></span>
           <span><b>Muneeb Ur Rehman</b><span>Software engineer &amp; product builder</span></span>
         </div>
         <dl>
